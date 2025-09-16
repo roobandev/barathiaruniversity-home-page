@@ -1,0 +1,622 @@
+* {
+    margin: 0px;
+    border: 0px;
+    padding: 0pc;
+}
+:root{
+  
+    --yello : rgb(252, 215, 122);
+
+}
+
+.head {
+    background-color:  rgba(0, 0, 0, 0.596);
+    display: flex;
+    color: white;
+    position: absolute;
+    width: 100%;
+    position: fixed;
+
+
+}
+
+.head img {
+    width: 400px;
+}
+
+.h1li li span:hover {
+    color: rgb(49, 24, 160);
+
+}
+
+.h1li li {
+    display: inline;
+   
+
+
+}
+
+.head1text {
+    margin-left: 60px;
+}
+
+.conimg img {
+    width: 100%;
+ 
+
+}
+
+.search {
+    width: 30px;
+    height: 30px;
+    box-shadow: inset 0px 0px 50px 0px rgb(24, 23, 23);
+    color: aliceblue;
+    margin-top: 15px;
+
+}
+
+.head select {
+    height: 25px;
+    padding: 05px;
+
+}
+
+.h2li li {
+    display: inline;
+    margin: 10px;
+   
+}
+.firstlist{
+    width: 900px;
+    margin-top: 5px;
+    display: flex;
+    font-size: 15px;
+}
+.black{
+    background-color: black;
+    height: 20px;
+    width: 20px;
+}
+.wight{
+    background-color: rgb(255, 255, 255);
+    height: 20px;
+    width: 20px;
+}
+.h2li{
+    margin-left: 10px;
+}
+.headbutton button{
+   background-color: rgb(252, 215, 122);
+  margin: 4px;
+  padding: 7px;
+  border-radius: 5px;
+  font-size: small;
+
+}
+.headbutton{
+    margin-top: 30px;
+}
+.menubutton{
+   background-color:  rgba(0, 0, 0, 0.596);
+    padding: 10px;
+    font-size: large;
+  position: fixed;
+  margin-top: 155px;
+  flex-grow: 4;
+  color: yellow;
+}
+.contant{
+    display: flex;
+    flex-grow: 6;
+    
+}
+
+.welcomlogo{
+  position: absolute;
+ display: flex;
+ background-color: rgba(0, 0, 0, 0.596);
+ height: 100px;
+ width: 400px;
+ color: yellow;
+ margin-top: 400px;
+ margin-left:65%;
+  box-shadow: 5px 0px 0px 0px red; 
+ }
+.firstmarquee h3{
+ padding: 30px;
+background-color: red;
+color: white;
+font-weight: 800;
+}
+.firstmarquee{
+    display: flex;
+    align-items: center;
+    height: 40px;
+    overflow: hidden;
+  
+    
+}
+.firstmarquee :nth-child(2){
+    width: 85%;
+  
+}
+.firstmarquee :first-child{
+    display: inline-block;
+}
+/* 8888888888888888888888888888888888888888888888888888888 */
+.page2 span{
+    color: red;
+   
+}
+.page2 p{
+    font-size: 1.3em;
+    margin: auto 6%;
+    text-align: start;
+}
+.page2 h2{
+     margin:auto 6%;
+    text-align: start;
+}
+.page2{
+    background-color: var(--yello);
+    padding: 50px;
+}
+.page2 button{
+    padding: 7px;
+    font-size: large;
+    background-color:  yellow;
+    color: white;
+    border-radius: 10px;
+    float: right;
+    
+}
+/* 888888888888888888888888888888888888888888888888888888888 */
+.bu{
+    background-image: url(page2img1.jpg );
+    background-size: 100% 100%;
+   display: inline-table;
+    height: 200px;
+    width: 300px;
+}
+.bucampus{
+    background-image: url(page2img2.jpg );
+    background-size: 100% 100%;
+    display: inline-table;
+    height: 200px;
+    width: 300px;
+}
+.innervideo1{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+.innervideo2{
+    display: flex;
+  flex-direction: column;
+   align-items: center;
+    
+}
+.innervideo3{
+    display: flex;
+  flex-direction: column;
+   align-items: center;
+    
+}
+.innervideo4{
+  display: flex;
+  flex-direction: column;
+   align-items: center;
+    
+}
+.videogallery button{
+    background-color: red;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 50%;
+    float: right ;
+    margin-top: 50%;
+    margin-left: 5px;
+    
+}
+.videogallery :last-child{
+    display: flex;
+}
+.page3 span{
+    color: red;
+    font-size: 1.2em;
+ 
+}
+.page3 h1{
+   
+     margin-left: 20px;
+}
+.videogallery div{
+    gap: 20px;
+}
+.videogallery{
+    margin: 30px;
+}
+.eventstable{
+    display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+ 
+  box-shadow: inset 0px 0px 100px 0px black;
+}
+.box{
+    height: 400px;
+    width: 350px;
+    /* background-color: red; */
+    overflow-y: hidden;
+  
+  
+
+}
+.innerbox{
+    display: flex;
+    position: relative;
+    width: 300px;
+    /* background-color: blue; */
+    margin: 5%;
+}
+.event{
+    /* border: 2px solid; */
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: inset 0px 0px 80px 0px black;
+    z-index: 1;
+    width: 200px;
+    height: 1em;
+  text-align: center;    
+  margin: auto 15%;
+  overflow: hidden;
+  
+   
+}
+.date{
+   height: 3.5em;
+   width: 3.5em;
+    background-color: var(--yello);
+    z-index: 2;
+     position: absolute;
+     border-radius: 10px;
+     margin-left: 30px;
+     margin-top: 22px;
+     text-align: center;
+     align-content: center;
+}
+.eventstable button{
+    padding: 1em;
+    background-color: var(--yello) ;
+    float: right;
+    border-radius: 10px;
+    margin: 1em;
+}
+.ResearchNews{
+    display: flex;
+    background-color: var(--yello);
+
+}
+.ResearchNews img{
+    border: 5px solid yellow;
+    height: 250px;
+    width: 350px;
+    margin: 50px auto;
+     
+  
+}
+.ResearchNews :first-child{
+    width: 50%;
+   text-align: center;
+}
+
+.Rakkiyappan{
+    background-color: white;
+   text-align: center;
+   width: 400px;
+   margin: 80px auto;
+}
+/* ********************************************************* */
+.page5{
+    margin-top: 2em;
+}
+.page5 span{
+    color: red;
+}
+.unitsofbu :last-child{
+    display: flex;
+    gap: 20px;
+  
+}
+.unitsofbu{
+    width: 80%;
+  margin: 5% 10% ;
+    
+}
+.school{
+    background-image: url(unitsbu1.jpg);
+    height: 150px;
+    width: 250px;
+    background-size: 100%;
+  
+   
+}
+.afcolleges{
+    background-image: url(unitsbu2.jpg);
+    height: 150px;
+    width: 250px;
+     background-size: 100%;
+}
+.drdo{
+    background-image: url(unitsbu3.jpg);
+    height: 150px;
+    width: 250px;
+     background-size: 100%;
+}
+.ugc{
+    background-image: url(unitsbu1.jpg);
+    height: 150px;
+    width: 250px;
+     background-size: 100%;
+}
+.photoeventgl{
+    display: flex;
+    justify-content: center;
+}
+.photogallery img{
+  height: 150px;
+  width: 250px;
+
+}
+.photogallery div{
+    display: flex;
+    width: 600px;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.eventgalary img{
+  height: 150px;
+  width: 250px;
+
+}
+.eventgalary div{
+    display: flex;
+    width: 600px;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.photoeventgl button{
+    padding: 15px;
+    border-radius: 10px;
+    background-color: var(--yello);
+    float: right;
+    margin: 10px;
+}
+.reachlocat button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: var(--yello);
+    margin: 5px;
+}
+.toreach div{
+    border: 1px solid;
+    height: 400px;
+    width: 400px;
+}
+.reachlocat{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.tolocat div{
+     border: 1px solid;
+    height: 400px;
+    width: 400px;
+}
+/* .toreach button{
+    float: right;
+} */
+.toreach ul li{
+    list-style-type: none;
+    padding: 5px;
+}
+/* **********************************************************8 */
+.footer{
+    margin-top: 30px;
+}
+.headfooter{
+display: flex;
+background-color: black;
+color: white;
+justify-content: space-around;
+align-items: center;
+
+}
+.headfooter img{
+    width: 300px;
+    height: 50px;
+    margin: 30px;
+}
+.headfooter :last-child{
+    /* width: 400px; */
+    text-align: center;
+}
+.bodyfooter{
+    display: flex;
+    background-color: rgb(31, 30, 30);
+    justify-content: space-evenly;
+    color: white;
+  
+}
+.bodyfooter ul li{
+      list-style: none;
+      padding: 5px;
+      color: rgb(255, 255, 255);
+}
+.bodyfooter h3{
+    padding: 10px;
+    color: var(--yello);
+}
+.bodyfooter div ul li:hover{
+    color: black;
+}
+.lastfooter{
+     color: white;
+  background-color:  rgb(31, 30, 30);
+}
+.linefooter ul li{
+    display: inline;
+}
+.linefooter{
+    width: 90%;
+  text-align: center;
+  padding: 20px;
+}
+.linefooter span{
+    padding: 10px;
+}
+.linefooter span:hover{
+    color: black;
+}
+.littleking{
+    display: flex;
+   width: 100%;
+   justify-content: space-evenly;
+}
+.littleking {
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 20px;
+}
+
+
+
+
+
+
+/* 888888888888888888888888888888888888888888888888888888888 */
+
+
+@media screen and (max-width:425px){
+    .head{
+        background-color: black;
+        flex-direction: column-reverse;
+        position: static;
+       
+        justify-content: space-around;
+    }
+    
+    
+    .h2li{
+         width: 100%;
+        text-align: center;
+         margin: 0px;
+        
+    }
+    .welcomlogo{
+        display: none;
+    }
+    .head img{
+        width:350px;
+    }
+    .firstlist{
+       width: 100%;
+    }
+   .headbutton{
+    display: none;
+   }
+   .h1li{
+        display: none;
+       
+   }
+   .menubutton span{
+   display: none;
+   }
+   .menubutton{
+    position: absolute;
+    margin-top: 0px;
+   }
+   .firstmarquee{
+    height: 20px;
+    font-size: small;
+   }
+   .videogallery :last-child{
+    flex-direction: column;
+   }
+  .innervideo3{
+    display: none;
+  }
+   .innervideo2{
+    display: none;
+   }
+.eventstable{
+    flex-direction: column;
+}
+.box{
+    margin: 2em;
+}
+.ResearchNews{
+    flex-direction: column;
+}
+.ResearchNews :first-child{
+    width: 90%;
+   
+}
+.ResearchNews img{
+     margin:  8% ;
+}
+.unitsofbu div{
+    margin: 10%;
+   flex-direction: column;
+}
+.drdo{
+   display: none;
+}
+.school{
+   display: none;
+}
+.photoeventgl{
+    flex-direction: column;
+}
+.photogallery div{
+    width: 350px;
+     justify-content: center;
+     margin: auto 8%;
+}
+.eventgalary div{
+    width: 350px;
+      justify-content: center;
+       margin: auto 8%;
+}
+.photoeventgl img{
+    width: 300px;
+    height: 200px;
+}
+.reachlocat{
+    flex-direction: column;
+    margin: auto 1em;
+}
+.headfooter{
+    flex-direction: column;
+}
+.bodyfooter{
+    flex-direction: column;
+}
+
+}  
+
+
+
+
+
+
+
+
+
+
+
+
+ 
